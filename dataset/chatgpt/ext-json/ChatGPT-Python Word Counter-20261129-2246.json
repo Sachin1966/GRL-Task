@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "title": "Python Word Counter",
+    "user": {
+      "name": "Anonymous",
+      "email": ""
+    },
+    "dates": {
+      "created": "11/29/2026 22:19:34",
+      "updated": "11/29/2026 22:35:59",
+      "exported": "11/29/2026 22:46:08"
+    },
+    "link": "https://chatgpt.com/c/6b0c579e-379c-83e8-bcea-5bb1a355c5b7",
+    "powered_by": "ChatGPT Exporter (https://www.chatgptexporter.com)"
+  },
+  "messages": [
+    {
+      "role": "Prompt",
+      "say": "Show a 5-line Python function that counts words, in a code block.",
+      "time": "11/29/2026, 10:19:18 PM"
+    },
+    {
+      "role": "Response",
+      "model": "gpt-6",
+      "say": "def count_words(text):\n    words = text.split()\n    return len(words)\n\nsentence = input(\"Enter a sentence: \")\nprint(\"Word count:\", count_words(sentence))",
+      "time": "11/29/2026, 10:19:37 PM"
+    },
+    {
+      "role": "Prompt",
+      "say": "Make a table comparing BM25 and dense retrieval, 3 rows. along with generative ai vllm",
+      "time": "11/29/2026, 10:35:45 PM"
+    },
+    {
+      "role": "Response",
+      "model": "gpt-6-mini",
+      "say": "BM25 vs Dense Retrieval vs Generative AI (vLLM)\n\nAspect\nBM25\nDense Retrieval\nGenerative AI (vLLM)\nWorking Principle\nKeyword-based search using term frequency and inverse document frequency\nUses embeddings and vector similarity to find semantically related content\nUses Large Language Models (LLMs) to generate human-like responses\nTechnology\nTF-IDF, Elasticsearch, OpenSearch\nSentence Transformers, FAISS, ChromaDB\nLLMs, Transformers, vLLM inference engine\nMain Purpose\nFinds exact keyword matches\nFinds contextually relevant information\nGenerates answers, summaries, and explanations\n\nIn a RAG pipeline:\n\nBM25 – Retrieves documents based on keywords.\n\nDense Retrieval – Retrieves documents based on semantic meaning.\n\nvLLM – Runs the LLM to generate responses using the retrieved context.\n\nImportant: vLLM is an LLM serving and inference engine, not a retrieval technique.",
+      "time": "11/29/2026, 10:35:49 PM"
+    }
+  ]
+}

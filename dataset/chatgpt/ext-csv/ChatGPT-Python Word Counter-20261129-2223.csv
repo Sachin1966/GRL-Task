@@ -1,0 +1,38 @@
+# Title: Python Word Counter
+# User: Anonymous
+# Created: 11/29/2026 22:19:34
+# Updated: 11/29/2026 22:21:44
+# Exported: 11/29/2026 22:23:38
+# Link: https://chatgpt.com/c/6b0c579e-379c-83e8-bcea-5bb1a355c5b7
+
+Prompt,Response
+"11/29/2026, 10:19:18 PM
+
+Show a 5-line Python function that counts words, in a code block.","11/29/2026, 10:19:37 PM · gpt-6
+
+def count_words(text):
+    words = text.split()
+    return len(words)
+
+sentence = input('Enter a sentence: ')
+print('Word count:', count_words(sentence))","11/29/2026, 10:21:06 PM
+
+Make a table comparing BM25 and dense retrieval, 3 rows.","11/29/2026, 10:21:09 PM · gpt-6
+
+Aspect
+BM25 Retrieval
+Dense Retrieval
+Approach
+Keyword-based sparse retrieval using term frequency and inverse document frequency.
+Semantic retrieval using dense vector embeddings.
+Strength
+Excellent at matching exact keywords, names, and technical terms.
+Understands meaning, context, and related concepts.
+Limitation
+Struggles with synonyms and different wordings.
+May miss exact keyword matches and requires embedding models.","11/29/2026, 10:21:31 PM
+
+Generate a simple picture of a USB-C cable.","11/29/2026, 10:21:32 PM · gpt-6-mini
+
+",
+# Powered by ChatGPT Exporter (https://www.chatgptexporter.com)

@@ -1,0 +1,12 @@
+File: inbox/exporter-tests/chatgpt/ext-csv\ChatGPT-Python Word Counter-20261129-2223.csv
+  Anonymous user: True | Email matches: 0 | Chat URL matches: 1
+File: inbox/exporter-tests/chatgpt/ext-csv\ChatGPT-Python Word Counter-20261129-2236.csv
+  Anonymous user: True | Email matches: 0 | Chat URL matches: 1
+File: inbox/exporter-tests/chatgpt/ext-csv\ww.csv
+  Anonymous user: True | Email matches: 0 | Chat URL matches: 1
+File: inbox/exporter-tests/chatgpt/ext-md\ChatGPT-Python Word Counter-20261129-2246.md
+  Anonymous user: True | Email matches: 0 | Chat URL matches: 2
+File: inbox/exporter-tests/chatgpt/ext-txt\ChatGPT-Python Word Counter-20261129-2246.txt
+  Anonymous user: True | Email matches: 0 | Chat URL matches: 1
+File: inbox/exporter-tests/chatgpt/ext-json\ChatGPT-Python Word Counter-20261129-2246.json
+  Anonymous user: True | Email matches: 0 | Chat URL matches: 1

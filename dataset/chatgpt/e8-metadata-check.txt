@@ -1,0 +1,5 @@
+Metadata Check Summary (E8 / R7) across all 4 ChatGPT Exporter formats:
+- ext-csv:  Speaker=Yes (Prompt/Response + model), Timestamp=Yes, Message_ID=No
+- ext-md:   Speaker=Yes (## Prompt:/## Response: + model), Timestamp=Yes, Message_ID=No
+- ext-txt:  Speaker=Yes (## Prompt:/## Response: + model), Timestamp=Yes, Message_ID=No
+- ext-json: Speaker=Yes (role + model), Timestamp=Yes (time), Message_ID=No (keys: role, [model], say, time)
