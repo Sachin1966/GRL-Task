@@ -4,12 +4,13 @@
 All four **ChatGPT Exporter** formats (`ext-csv`, `ext-md`, `ext-txt`, `ext-json`) were collected and inspected locally inside `inbox/exporter-tests/chatgpt/`:
 - **What worked:** `User Info` was successfully suppressed across all four formats (`Anonymous` user, `0` email matches). `ext-md` preserved Markdown code-block fences (` ```python `) and Markdown table pipe syntax (`|`).
 - **What failed:**
-  - **R6 (`fail` across all 4 formats):** `Conversation Link` remained ON in ChatGPT Exporter, leaking `https://chatgpt.com/c/6b0c579e-379c-83e8-bcea-5bb1a355c5b7` in CSV (`# Link:`), MD (`**Link:**`), TXT (`Link:`), and JSON (`metadata.link`).
+  - **R5 (`fail` on `ext-md`, Round 2):** DevTools → Network (`dataset/chatgpt/network-md-devtools.jpg`) caught the extension (`content.js:2`) sending a `0.7 kB` `fetch` request to `/track` (`200 OK`, `258 ms`) during export, flagged for reviewer inspection.
+  - **R6 (`fail` across all 4 formats):** `Conversation Link` remained ON in ChatGPT Exporter, leaking the chat URL (`https://chatgpt.com/c/<id>`) in CSV (`# Link:`), MD (`**Link:**`), TXT (`Link:`), and JSON (`metadata.link`).
   - **R7 (`fail` across all 4 formats):** Speaker (`role`/`Prompt`/`Response` + model) and Timestamp (`time`) are present in all 4 formats, but **Message ID is missing in every format** (even JSON messages only contain `role`, `model`, `say`, `time`).
   - **R2/R3 (`N` on M5):** In the `22:23` CSV, the `M5` image-generation prompt had an **empty response cell** (no image bytes, URL, or placeholder). After `M10` branched the chat, `M2` and `M5` were absent from the `22:46` MD/TXT/JSON exports.
   - **Formatting loss:** `ext-txt`, `ext-csv`, and even `ext-json` (`say` field) stripped Markdown code-block fences/language tags (`M1`) and flattened table pipes (`M10`). Only `ext-md` preserved both.
 - **Safety note:** An accidental PDF export (`ChatGPT-Python Word Counter-20261129-2245.pdf`) was generated during testing; it was moved into `inbox/exporter-tests/chatgpt/` (git-ignored) and excluded from committed outputs.
-- **What is pending:** `official` ZIP export (`E4`), `M3`/`M4`/`M6`–`M9`/`M11` test items, `E3` DevTools Network capture (`R5`), `E6` Day 0/1/7 link persistence (`R4`), and `R9` pair review.
+- **What is pending:** `official` ZIP export (`E4`, requested `2026-12-01` and awaiting OpenAI email), `M3`/`M4`/`M6`–`M9`/`M11` test items, `E6` Day 0/1/7 link persistence (`R4`), and `R9` pair review.
 
 ---
 
@@ -66,7 +67,7 @@ Verified in `inbox/exporter-tests/chatgpt/e8-metadata-check.txt`:
 ## Limitations
 1. `work/exporter-scout/inspect_export.py`, `INTERFACES.v0.md`, and `consent-note.md` were not included in the workspace; local `python -I` scripts were used for inspection.
 2. ChatGPT usage limits prevented sending `M3`, `M4`, and `M6`–`M9`, and `M11` was not sent.
-3. Official export (`E4`), DevTools Network capture (`E3`), Day 0/1/7 link persistence (`E6`), and pair review (`R9`) remain pending.
+3. Official export (`E4`, requested `2026-12-01`, awaiting OpenAI email), Day 0/1/7 link persistence (`E6`), and pair review (`R9`) remain pending. Network capture (`E3`) was completed for `ext-md` only.
 
 ---
 
